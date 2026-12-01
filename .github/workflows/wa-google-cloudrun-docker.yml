@@ -34,7 +34,7 @@ jobs:
           context: ./
           push: true
           dockerfile: ./Dockerfile # Specify the path to your Dockerfile here
-          tags: kaiogama/webacademy:latest
+          tags: kaiogama/webacademy:latest # Specify the path to your Dockerfile here
   deploy:
     needs: lint
     name: Setup Gcloud Account
